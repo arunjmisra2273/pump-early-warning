@@ -7,14 +7,12 @@ build/
 dist/
 .pytest_cache/
 
-# Raw dataset & binary model weights (shipped via Hugging Face Hub)
+# Raw dataset, intermediate caches, large CSV & binary weights (shipped via Hugging Face Hub)
 data/raw/
+data/cache/
+data/processed/pump_test_unseen.csv
 artifacts/
 
 # OS / Editor noise
 .DS_Store
 .vscode/
-
-# Intermediate cached matrices & large CSV exports
-data/cache/
-data/processed/*.csv
