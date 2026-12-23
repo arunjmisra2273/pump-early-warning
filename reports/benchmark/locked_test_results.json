@@ -1,0 +1,737 @@
+{
+  "ml1_pca": {
+    "display_name": "ML-1: PCA (SPE + T^2)",
+    "artifact_size_kb": 1449.7,
+    "calibrator": {
+      "alert_threshold": 65.0,
+      "ema_span_min": 5,
+      "persistence_min": 30,
+      "p50": 0.15479907028503342,
+      "scale": 0.8132983250981625,
+      "z_alert": 5.6229,
+      "k": 0.07661223142728027
+    },
+    "val_metrics": {
+      "breakdowns_total": 2,
+      "breakdowns_caught": 1,
+      "catch_rate": 0.5,
+      "false_alarm_episodes": 1,
+      "false_alarm_minutes": 158,
+      "eligible_normal_weeks": 4.679,
+      "false_alarms_per_week": 0.214,
+      "median_lead_time_hours": 44.7,
+      "min_lead_time_hours": 44.7,
+      "max_lead_time_hours": 44.7,
+      "normal_health_median": 99.77,
+      "normal_health_p05": 91.74,
+      "breakdown_details": [
+        {
+          "local_event_id": 1,
+          "broken_pos": 5790,
+          "broken_timestamp": "2018-05-25 00:30:00",
+          "caught": false,
+          "first_alert_pos": null,
+          "first_alert_timestamp": null,
+          "lead_time_hours": null,
+          "started_before_72h_horizon": false,
+          "min_health_in_horizon": 27.41
+        },
+        {
+          "local_event_id": 2,
+          "broken_pos": 56040,
+          "broken_timestamp": "2018-06-28 22:00:00",
+          "caught": true,
+          "first_alert_pos": 53358,
+          "first_alert_timestamp": "2018-06-27 01:18:00",
+          "lead_time_hours": 44.7,
+          "started_before_72h_horizon": false,
+          "min_health_in_horizon": 39.66
+        }
+      ],
+      "false_alarm_episode_windows": [
+        {
+          "start_pos": 64431,
+          "end_pos": 64664,
+          "start_ts": "2018-07-04 17:51:00",
+          "end_ts": "2018-07-04 21:44:00",
+          "duration_min": 234
+        }
+      ]
+    },
+    "val_steady_fa_episodes": 0,
+    "val_steady_fa_per_week": 0.0,
+    "test_cpu_infer_seconds": 0.7,
+    "test_explain_seconds": 0.0,
+    "test_metrics": {
+      "breakdowns_total": 2,
+      "breakdowns_caught": 0,
+      "catch_rate": 0.0,
+      "false_alarm_episodes": 4,
+      "false_alarm_minutes": 505,
+      "eligible_normal_weeks": 7.417,
+      "false_alarms_per_week": 0.539,
+      "median_lead_time_hours": null,
+      "min_lead_time_hours": null,
+      "max_lead_time_hours": null,
+      "normal_health_median": 98.72,
+      "normal_health_p05": 88.35,
+      "breakdown_details": [
+        {
+          "local_event_id": 1,
+          "broken_pos": 4331,
+          "broken_timestamp": "2018-07-08 00:11:00",
+          "caught": false,
+          "first_alert_pos": null,
+          "first_alert_timestamp": null,
+          "lead_time_hours": null,
+          "started_before_72h_horizon": false,
+          "min_health_in_horizon": 42.2
+        },
+        {
+          "local_event_id": 2,
+          "broken_pos": 29640,
+          "broken_timestamp": "2018-07-25 14:00:00",
+          "caught": false,
+          "first_alert_pos": null,
+          "first_alert_timestamp": null,
+          "lead_time_hours": null,
+          "started_before_72h_horizon": false,
+          "min_health_in_horizon": 66.32
+        }
+      ],
+      "false_alarm_episode_windows": [
+        {
+          "start_pos": 4373,
+          "end_pos": 4426,
+          "start_ts": "2018-07-08 00:53:00",
+          "end_ts": "2018-07-08 01:46:00",
+          "duration_min": 54
+        },
+        {
+          "start_pos": 18238,
+          "end_pos": 18429,
+          "start_ts": "2018-07-17 15:58:00",
+          "end_ts": "2018-07-17 19:09:00",
+          "duration_min": 192
+        },
+        {
+          "start_pos": 29716,
+          "end_pos": 30236,
+          "start_ts": "2018-07-25 15:16:00",
+          "end_ts": "2018-07-25 23:56:00",
+          "duration_min": 521
+        },
+        {
+          "start_pos": 58390,
+          "end_pos": 58395,
+          "start_ts": "2018-08-14 13:10:00",
+          "end_ts": "2018-08-14 13:15:00",
+          "duration_min": 6
+        }
+      ]
+    },
+    "test_steady_fa_episodes": 2,
+    "test_steady_fa_per_week": 0.27,
+    "test_attribution_audit": {
+      "mean_top1_consistency": null,
+      "mean_top3_jaccard": null,
+      "events": [
+        {
+          "local_event_id": 1,
+          "caught": false,
+          "onset_top3": [],
+          "top1_consistency": null,
+          "top3_jaccard": null
+        },
+        {
+          "local_event_id": 2,
+          "caught": false,
+          "onset_top3": [],
+          "top1_consistency": null,
+          "top3_jaccard": null
+        }
+      ]
+    }
+  },
+  "ml2_iforest": {
+    "display_name": "ML-2: Isolation Forest",
+    "artifact_size_kb": 2676.1,
+    "calibrator": {
+      "alert_threshold": 65.0,
+      "ema_span_min": 5,
+      "persistence_min": 30,
+      "p50": 0.35835375105850226,
+      "scale": 0.0889358065641675,
+      "z_alert": 2.6347,
+      "k": 0.16350359285400776
+    },
+    "val_metrics": {
+      "breakdowns_total": 2,
+      "breakdowns_caught": 1,
+      "catch_rate": 0.5,
+      "false_alarm_episodes": 0,
+      "false_alarm_minutes": 0,
+      "eligible_normal_weeks": 4.679,
+      "false_alarms_per_week": 0.0,
+      "median_lead_time_hours": 59.65,
+      "min_lead_time_hours": 59.65,
+      "max_lead_time_hours": 59.65,
+      "normal_health_median": 98.41,
+      "normal_health_p05": 91.32,
+      "breakdown_details": [
+        {
+          "local_event_id": 1,
+          "broken_pos": 5790,
+          "broken_timestamp": "2018-05-25 00:30:00",
+          "caught": false,
+          "first_alert_pos": null,
+          "first_alert_timestamp": null,
+          "lead_time_hours": null,
+          "started_before_72h_horizon": false,
+          "min_health_in_horizon": 71.01
+        },
+        {
+          "local_event_id": 2,
+          "broken_pos": 56040,
+          "broken_timestamp": "2018-06-28 22:00:00",
+          "caught": true,
+          "first_alert_pos": 52461,
+          "first_alert_timestamp": "2018-06-26 10:21:00",
+          "lead_time_hours": 59.65,
+          "started_before_72h_horizon": false,
+          "min_health_in_horizon": 54.64
+        }
+      ],
+      "false_alarm_episode_windows": []
+    },
+    "val_steady_fa_episodes": 0,
+    "val_steady_fa_per_week": 0.0,
+    "test_cpu_infer_seconds": 93.95,
+    "test_explain_seconds": 0.0,
+    "test_metrics": {
+      "breakdowns_total": 2,
+      "breakdowns_caught": 0,
+      "catch_rate": 0.0,
+      "false_alarm_episodes": 2,
+      "false_alarm_minutes": 374,
+      "eligible_normal_weeks": 7.417,
+      "false_alarms_per_week": 0.27,
+      "median_lead_time_hours": null,
+      "min_lead_time_hours": null,
+      "max_lead_time_hours": null,
+      "normal_health_median": 95.56,
+      "normal_health_p05": 84.45,
+      "breakdown_details": [
+        {
+          "local_event_id": 1,
+          "broken_pos": 4331,
+          "broken_timestamp": "2018-07-08 00:11:00",
+          "caught": false,
+          "first_alert_pos": null,
+          "first_alert_timestamp": null,
+          "lead_time_hours": null,
+          "started_before_72h_horizon": false,
+          "min_health_in_horizon": 67.23
+        },
+        {
+          "local_event_id": 2,
+          "broken_pos": 29640,
+          "broken_timestamp": "2018-07-25 14:00:00",
+          "caught": false,
+          "first_alert_pos": null,
+          "first_alert_timestamp": null,
+          "lead_time_hours": null,
+          "started_before_72h_horizon": false,
+          "min_health_in_horizon": 78.03
+        }
+      ],
+      "false_alarm_episode_windows": [
+        {
+          "start_pos": 18241,
+          "end_pos": 18433,
+          "start_ts": "2018-07-17 16:01:00",
+          "end_ts": "2018-07-17 19:13:00",
+          "duration_min": 193
+        },
+        {
+          "start_pos": 29716,
+          "end_pos": 30237,
+          "start_ts": "2018-07-25 15:16:00",
+          "end_ts": "2018-07-25 23:57:00",
+          "duration_min": 522
+        }
+      ]
+    },
+    "test_steady_fa_episodes": 1,
+    "test_steady_fa_per_week": 0.135,
+    "test_attribution_audit": {
+      "mean_top1_consistency": null,
+      "mean_top3_jaccard": null,
+      "events": [
+        {
+          "local_event_id": 1,
+          "caught": false,
+          "onset_top3": [],
+          "top1_consistency": null,
+          "top3_jaccard": null
+        },
+        {
+          "local_event_id": 2,
+          "caught": false,
+          "onset_top3": [],
+          "top1_consistency": null,
+          "top3_jaccard": null
+        }
+      ]
+    }
+  },
+  "dl1_mlp_dae": {
+    "display_name": "DL-1: MLP Denoising AE",
+    "artifact_size_kb": 1482.1,
+    "calibrator": {
+      "alert_threshold": 65.0,
+      "ema_span_min": 5,
+      "persistence_min": 30,
+      "p50": 0.9362277966462227,
+      "scale": 6.991836054985896,
+      "z_alert": 11.8876,
+      "k": 0.03623800566072666
+    },
+    "val_metrics": {
+      "breakdowns_total": 2,
+      "breakdowns_caught": 1,
+      "catch_rate": 0.5,
+      "false_alarm_episodes": 0,
+      "false_alarm_minutes": 0,
+      "eligible_normal_weeks": 4.679,
+      "false_alarms_per_week": 0.0,
+      "median_lead_time_hours": 44.67,
+      "min_lead_time_hours": 44.67,
+      "max_lead_time_hours": 44.67,
+      "normal_health_median": 99.28,
+      "normal_health_p05": 91.15,
+      "breakdown_details": [
+        {
+          "local_event_id": 1,
+          "broken_pos": 5790,
+          "broken_timestamp": "2018-05-25 00:30:00",
+          "caught": false,
+          "first_alert_pos": null,
+          "first_alert_timestamp": null,
+          "lead_time_hours": null,
+          "started_before_72h_horizon": false,
+          "min_health_in_horizon": 52.91
+        },
+        {
+          "local_event_id": 2,
+          "broken_pos": 56040,
+          "broken_timestamp": "2018-06-28 22:00:00",
+          "caught": true,
+          "first_alert_pos": 53360,
+          "first_alert_timestamp": "2018-06-27 01:20:00",
+          "lead_time_hours": 44.67,
+          "started_before_72h_horizon": false,
+          "min_health_in_horizon": 42.94
+        }
+      ],
+      "false_alarm_episode_windows": []
+    },
+    "val_steady_fa_episodes": 0,
+    "val_steady_fa_per_week": 0.0,
+    "test_cpu_infer_seconds": 0.56,
+    "test_explain_seconds": 0.0,
+    "test_metrics": {
+      "breakdowns_total": 2,
+      "breakdowns_caught": 0,
+      "catch_rate": 0.0,
+      "false_alarm_episodes": 2,
+      "false_alarm_minutes": 508,
+      "eligible_normal_weeks": 7.417,
+      "false_alarms_per_week": 0.27,
+      "median_lead_time_hours": null,
+      "min_lead_time_hours": null,
+      "max_lead_time_hours": null,
+      "normal_health_median": 98.7,
+      "normal_health_p05": 89.91,
+      "breakdown_details": [
+        {
+          "local_event_id": 1,
+          "broken_pos": 4331,
+          "broken_timestamp": "2018-07-08 00:11:00",
+          "caught": false,
+          "first_alert_pos": null,
+          "first_alert_timestamp": null,
+          "lead_time_hours": null,
+          "started_before_72h_horizon": false,
+          "min_health_in_horizon": 63.07
+        },
+        {
+          "local_event_id": 2,
+          "broken_pos": 29640,
+          "broken_timestamp": "2018-07-25 14:00:00",
+          "caught": false,
+          "first_alert_pos": null,
+          "first_alert_timestamp": null,
+          "lead_time_hours": null,
+          "started_before_72h_horizon": false,
+          "min_health_in_horizon": 79.75
+        }
+      ],
+      "false_alarm_episode_windows": [
+        {
+          "start_pos": 18238,
+          "end_pos": 18490,
+          "start_ts": "2018-07-17 15:58:00",
+          "end_ts": "2018-07-17 20:10:00",
+          "duration_min": 253
+        },
+        {
+          "start_pos": 29716,
+          "end_pos": 30234,
+          "start_ts": "2018-07-25 15:16:00",
+          "end_ts": "2018-07-25 23:54:00",
+          "duration_min": 519
+        }
+      ]
+    },
+    "test_steady_fa_episodes": 1,
+    "test_steady_fa_per_week": 0.135,
+    "test_attribution_audit": {
+      "mean_top1_consistency": null,
+      "mean_top3_jaccard": null,
+      "events": [
+        {
+          "local_event_id": 1,
+          "caught": false,
+          "onset_top3": [],
+          "top1_consistency": null,
+          "top3_jaccard": null
+        },
+        {
+          "local_event_id": 2,
+          "caught": false,
+          "onset_top3": [],
+          "top1_consistency": null,
+          "top3_jaccard": null
+        }
+      ]
+    }
+  },
+  "dl2_cnn1d_ae": {
+    "display_name": "DL-2: 1D-CNN AE (Raw 60m)",
+    "artifact_size_kb": 319.4,
+    "calibrator": {
+      "alert_threshold": 65.0,
+      "ema_span_min": 10,
+      "persistence_min": 30,
+      "p50": 0.05151562042860383,
+      "scale": 0.10004003076913304,
+      "z_alert": 14.726,
+      "k": 0.02925321988947808
+    },
+    "val_metrics": {
+      "breakdowns_total": 2,
+      "breakdowns_caught": 2,
+      "catch_rate": 1.0,
+      "false_alarm_episodes": 4,
+      "false_alarm_minutes": 742,
+      "eligible_normal_weeks": 4.679,
+      "false_alarms_per_week": 0.855,
+      "median_lead_time_hours": 57.35,
+      "min_lead_time_hours": 56.15,
+      "max_lead_time_hours": 58.55,
+      "normal_health_median": 92.94,
+      "normal_health_p05": 87.48,
+      "breakdown_details": [
+        {
+          "local_event_id": 1,
+          "broken_pos": 5790,
+          "broken_timestamp": "2018-05-25 00:30:00",
+          "caught": true,
+          "first_alert_pos": 2277,
+          "first_alert_timestamp": "2018-05-22 13:57:00",
+          "lead_time_hours": 58.55,
+          "started_before_72h_horizon": false,
+          "min_health_in_horizon": 4.44
+        },
+        {
+          "local_event_id": 2,
+          "broken_pos": 56040,
+          "broken_timestamp": "2018-06-28 22:00:00",
+          "caught": true,
+          "first_alert_pos": 52671,
+          "first_alert_timestamp": "2018-06-26 13:51:00",
+          "lead_time_hours": 56.15,
+          "started_before_72h_horizon": false,
+          "min_health_in_horizon": 1.02
+        }
+      ],
+      "false_alarm_episode_windows": [
+        {
+          "start_pos": 6396,
+          "end_pos": 6682,
+          "start_ts": "2018-05-25 10:36:00",
+          "end_ts": "2018-05-25 15:22:00",
+          "duration_min": 287
+        },
+        {
+          "start_pos": 18414,
+          "end_pos": 18464,
+          "start_ts": "2018-06-02 18:54:00",
+          "end_ts": "2018-06-02 19:44:00",
+          "duration_min": 51
+        },
+        {
+          "start_pos": 29401,
+          "end_pos": 29435,
+          "start_ts": "2018-06-10 10:01:00",
+          "end_ts": "2018-06-10 10:35:00",
+          "duration_min": 35
+        },
+        {
+          "start_pos": 64431,
+          "end_pos": 64799,
+          "start_ts": "2018-07-04 17:51:00",
+          "end_ts": "2018-07-04 23:59:00",
+          "duration_min": 369
+        }
+      ]
+    },
+    "val_steady_fa_episodes": 2,
+    "val_steady_fa_per_week": 0.427,
+    "test_cpu_infer_seconds": 7.18,
+    "test_explain_seconds": 0.002,
+    "test_metrics": {
+      "breakdowns_total": 2,
+      "breakdowns_caught": 2,
+      "catch_rate": 1.0,
+      "false_alarm_episodes": 18,
+      "false_alarm_minutes": 2122,
+      "eligible_normal_weeks": 7.417,
+      "false_alarms_per_week": 2.427,
+      "median_lead_time_hours": 55.58,
+      "min_lead_time_hours": 39.45,
+      "max_lead_time_hours": 71.7,
+      "normal_health_median": 83.57,
+      "normal_health_p05": 67.1,
+      "breakdown_details": [
+        {
+          "local_event_id": 1,
+          "broken_pos": 4331,
+          "broken_timestamp": "2018-07-08 00:11:00",
+          "caught": true,
+          "first_alert_pos": 29,
+          "first_alert_timestamp": "2018-07-05 00:29:00",
+          "lead_time_hours": 71.7,
+          "started_before_72h_horizon": false,
+          "min_health_in_horizon": 8.29
+        },
+        {
+          "local_event_id": 2,
+          "broken_pos": 29640,
+          "broken_timestamp": "2018-07-25 14:00:00",
+          "caught": true,
+          "first_alert_pos": 27273,
+          "first_alert_timestamp": "2018-07-23 22:33:00",
+          "lead_time_hours": 39.45,
+          "started_before_72h_horizon": false,
+          "min_health_in_horizon": 7.7
+        }
+      ],
+      "false_alarm_episode_windows": [
+        {
+          "start_pos": 4373,
+          "end_pos": 4634,
+          "start_ts": "2018-07-08 00:53:00",
+          "end_ts": "2018-07-08 05:14:00",
+          "duration_min": 262
+        },
+        {
+          "start_pos": 18239,
+          "end_pos": 18720,
+          "start_ts": "2018-07-17 15:59:00",
+          "end_ts": "2018-07-18 00:00:00",
+          "duration_min": 482
+        },
+        {
+          "start_pos": 22483,
+          "end_pos": 22721,
+          "start_ts": "2018-07-20 14:43:00",
+          "end_ts": "2018-07-20 18:41:00",
+          "duration_min": 239
+        },
+        {
+          "start_pos": 24765,
+          "end_pos": 24789,
+          "start_ts": "2018-07-22 04:45:00",
+          "end_ts": "2018-07-22 05:09:00",
+          "duration_min": 25
+        },
+        {
+          "start_pos": 29716,
+          "end_pos": 30284,
+          "start_ts": "2018-07-25 15:16:00",
+          "end_ts": "2018-07-26 00:44:00",
+          "duration_min": 569
+        },
+        {
+          "start_pos": 33991,
+          "end_pos": 34038,
+          "start_ts": "2018-07-28 14:31:00",
+          "end_ts": "2018-07-28 15:18:00",
+          "duration_min": 48
+        },
+        {
+          "start_pos": 34921,
+          "end_pos": 35105,
+          "start_ts": "2018-07-29 06:01:00",
+          "end_ts": "2018-07-29 09:05:00",
+          "duration_min": 185
+        },
+        {
+          "start_pos": 39842,
+          "end_pos": 39860,
+          "start_ts": "2018-08-01 16:02:00",
+          "end_ts": "2018-08-01 16:20:00",
+          "duration_min": 19
+        },
+        {
+          "start_pos": 55514,
+          "end_pos": 55536,
+          "start_ts": "2018-08-12 13:14:00",
+          "end_ts": "2018-08-12 13:36:00",
+          "duration_min": 23
+        },
+        {
+          "start_pos": 58390,
+          "end_pos": 58438,
+          "start_ts": "2018-08-14 13:10:00",
+          "end_ts": "2018-08-14 13:58:00",
+          "duration_min": 49
+        },
+        {
+          "start_pos": 60217,
+          "end_pos": 60257,
+          "start_ts": "2018-08-15 19:37:00",
+          "end_ts": "2018-08-15 20:17:00",
+          "duration_min": 41
+        },
+        {
+          "start_pos": 64902,
+          "end_pos": 65045,
+          "start_ts": "2018-08-19 01:42:00",
+          "end_ts": "2018-08-19 04:05:00",
+          "duration_min": 144
+        },
+        {
+          "start_pos": 65532,
+          "end_pos": 65550,
+          "start_ts": "2018-08-19 12:12:00",
+          "end_ts": "2018-08-19 12:30:00",
+          "duration_min": 19
+        },
+        {
+          "start_pos": 68289,
+          "end_pos": 68309,
+          "start_ts": "2018-08-21 10:09:00",
+          "end_ts": "2018-08-21 10:29:00",
+          "duration_min": 21
+        },
+        {
+          "start_pos": 72616,
+          "end_pos": 72630,
+          "start_ts": "2018-08-24 10:16:00",
+          "end_ts": "2018-08-24 10:30:00",
+          "duration_min": 15
+        },
+        {
+          "start_pos": 76330,
+          "end_pos": 76358,
+          "start_ts": "2018-08-27 00:10:00",
+          "end_ts": "2018-08-27 00:38:00",
+          "duration_min": 29
+        },
+        {
+          "start_pos": 81653,
+          "end_pos": 81677,
+          "start_ts": "2018-08-30 16:53:00",
+          "end_ts": "2018-08-30 17:17:00",
+          "duration_min": 25
+        },
+        {
+          "start_pos": 82602,
+          "end_pos": 83202,
+          "start_ts": "2018-08-31 08:42:00",
+          "end_ts": "2018-08-31 18:42:00",
+          "duration_min": 601
+        }
+      ]
+    },
+    "test_steady_fa_episodes": 16,
+    "test_steady_fa_per_week": 2.157,
+    "test_attribution_audit": {
+      "mean_top1_consistency": 0.4,
+      "mean_top3_jaccard": 0.61,
+      "events": [
+        {
+          "local_event_id": 1,
+          "caught": true,
+          "first_alert_timestamp": "2018-07-05 00:29:00",
+          "lead_time_hours": 71.7,
+          "sampled_points": 5,
+          "onset_top3": [
+            {
+              "sensor": "sensor_44",
+              "share_pct": 21.8,
+              "score": 43.1661,
+              "top_feature": "sensor_44__60m_waveform"
+            },
+            {
+              "sensor": "sensor_00",
+              "share_pct": 21.1,
+              "score": 41.7415,
+              "top_feature": "sensor_00__60m_waveform"
+            },
+            {
+              "sensor": "sensor_47",
+              "share_pct": 15.0,
+              "score": 29.6371,
+              "top_feature": "sensor_47__60m_waveform"
+            }
+          ],
+          "top1_consistency": 0.6,
+          "top3_jaccard": 0.58
+        },
+        {
+          "local_event_id": 2,
+          "caught": true,
+          "first_alert_timestamp": "2018-07-23 22:33:00",
+          "lead_time_hours": 39.45,
+          "sampled_points": 5,
+          "onset_top3": [
+            {
+              "sensor": "sensor_45",
+              "share_pct": 15.2,
+              "score": 18.118,
+              "top_feature": "sensor_45__60m_waveform"
+            },
+            {
+              "sensor": "sensor_44",
+              "share_pct": 11.4,
+              "score": 13.6313,
+              "top_feature": "sensor_44__60m_waveform"
+            },
+            {
+              "sensor": "sensor_47",
+              "share_pct": 9.9,
+              "score": 11.8569,
+              "top_feature": "sensor_47__60m_waveform"
+            }
+          ],
+          "top1_consistency": 0.2,
+          "top3_jaccard": 0.64
+        }
+      ]
+    }
+  }
+}
