@@ -1,0 +1,16 @@
+# Environments & Python build artifacts
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+
+# Raw dataset & binary model weights (shipped via Hugging Face Hub)
+data/raw/
+artifacts/
+
+# OS / Editor noise
+.DS_Store
+.vscode/

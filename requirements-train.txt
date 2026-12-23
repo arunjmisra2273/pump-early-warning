@@ -1,0 +1,8 @@
+-r requirements-serve.txt
+kagglehub>=0.3
+onnx>=1.16
+onnxscript>=0.1
+shap>=0.46
+matplotlib>=3.9
+seaborn>=0.13
+tqdm>=4.66
