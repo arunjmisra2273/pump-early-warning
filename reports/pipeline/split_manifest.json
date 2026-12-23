@@ -1,0 +1,181 @@
+{
+  "config": {
+    "active_sensors": [
+      "sensor_00",
+      "sensor_01",
+      "sensor_02",
+      "sensor_03",
+      "sensor_04",
+      "sensor_05",
+      "sensor_06",
+      "sensor_07",
+      "sensor_08",
+      "sensor_09",
+      "sensor_10",
+      "sensor_11",
+      "sensor_12",
+      "sensor_13",
+      "sensor_14",
+      "sensor_16",
+      "sensor_17",
+      "sensor_18",
+      "sensor_19",
+      "sensor_20",
+      "sensor_21",
+      "sensor_22",
+      "sensor_23",
+      "sensor_24",
+      "sensor_25",
+      "sensor_26",
+      "sensor_27",
+      "sensor_28",
+      "sensor_29",
+      "sensor_30",
+      "sensor_31",
+      "sensor_32",
+      "sensor_33",
+      "sensor_34",
+      "sensor_35",
+      "sensor_36",
+      "sensor_37",
+      "sensor_38",
+      "sensor_39",
+      "sensor_40",
+      "sensor_41",
+      "sensor_42",
+      "sensor_43",
+      "sensor_44",
+      "sensor_45",
+      "sensor_46",
+      "sensor_47",
+      "sensor_48",
+      "sensor_49"
+    ],
+    "dropped_sensors": [
+      "sensor_15",
+      "sensor_50",
+      "sensor_51"
+    ],
+    "ffill_limit": 15,
+    "rolling_windows": [
+      15,
+      60,
+      360
+    ],
+    "rolling_stats": [
+      "mean",
+      "std",
+      "slope",
+      "range"
+    ],
+    "seq_window_len": 60,
+    "clip_bound": 50.0,
+    "train_val_cut": "2018-05-21 00:00:00",
+    "val_test_cut": "2018-07-05 00:00:00",
+    "pre_failure_buffer_min": 1440,
+    "post_recovery_buffer_min": 360,
+    "dl_earlystop_frac": 0.15,
+    "early_warning_min_hours": 1.0,
+    "early_warning_max_hours": 72.0,
+    "alert_cooldown_hours": 6.0
+  },
+  "feature_count": 588,
+  "raw_sensor_count": 49,
+  "scaler_fallbacks": {
+    "feature_scaler_std_fallbacks": 0,
+    "feature_scaler_unit_fallbacks": 0,
+    "raw_scaler_std_fallbacks": 0,
+    "raw_scaler_unit_fallbacks": 0
+  },
+  "train_clean_counts": {
+    "total_rows": 72000,
+    "clean_point_rows": 61231,
+    "clean_rolling_rows": 59795,
+    "dl_rolling_fit_rows": 50826,
+    "dl_rolling_es_rows": 8969,
+    "clean_seq_rows": 60995,
+    "dl_seq_fit_rows": 51726,
+    "dl_seq_es_rows": 9269,
+    "dl_earlystop_cutoff_timestamp": "2018-05-12 08:39:00"
+  },
+  "splits": {
+    "train": {
+      "start": "2018-04-01 00:00:00",
+      "end": "2018-05-20 23:59:00",
+      "rows": 72000,
+      "breakdowns": [
+        {
+          "local_event_id": 1,
+          "broken_pos": 17155,
+          "broken_timestamp": "2018-04-12 21:55:00",
+          "recovery_end_pos": 18099,
+          "recovery_end_timestamp": "2018-04-13 13:39:00",
+          "recovery_minutes": 944
+        },
+        {
+          "local_event_id": 2,
+          "broken_pos": 24510,
+          "broken_timestamp": "2018-04-18 00:30:00",
+          "recovery_end_pos": 27620,
+          "recovery_end_timestamp": "2018-04-20 04:20:00",
+          "recovery_minutes": 3110
+        },
+        {
+          "local_event_id": 3,
+          "broken_pos": 69318,
+          "broken_timestamp": "2018-05-19 03:18:00",
+          "recovery_end_pos": 70630,
+          "recovery_end_timestamp": "2018-05-20 01:10:00",
+          "recovery_minutes": 1312
+        }
+      ]
+    },
+    "val": {
+      "start": "2018-05-21 00:00:00",
+      "end": "2018-07-04 23:59:00",
+      "rows": 64800,
+      "breakdowns": [
+        {
+          "local_event_id": 1,
+          "broken_pos": 5790,
+          "broken_timestamp": "2018-05-25 00:30:00",
+          "recovery_end_pos": 6395,
+          "recovery_end_timestamp": "2018-05-25 10:35:00",
+          "recovery_minutes": 605
+        },
+        {
+          "local_event_id": 2,
+          "broken_pos": 56040,
+          "broken_timestamp": "2018-06-28 22:00:00",
+          "recovery_end_pos": 64430,
+          "recovery_end_timestamp": "2018-07-04 17:50:00",
+          "recovery_minutes": 8390
+        }
+      ]
+    },
+    "test": {
+      "start": "2018-07-05 00:00:00",
+      "end": "2018-08-31 23:59:00",
+      "rows": 83520,
+      "breakdowns": [
+        {
+          "local_event_id": 1,
+          "broken_pos": 4331,
+          "broken_timestamp": "2018-07-08 00:11:00",
+          "recovery_end_pos": 4372,
+          "recovery_end_timestamp": "2018-07-08 00:52:00",
+          "recovery_minutes": 41
+        },
+        {
+          "local_event_id": 2,
+          "broken_pos": 29640,
+          "broken_timestamp": "2018-07-25 14:00:00",
+          "recovery_end_pos": 29715,
+          "recovery_end_timestamp": "2018-07-25 15:15:00",
+          "recovery_minutes": 75
+        }
+      ]
+    }
+  },
+  "elapsed_seconds": 34.28
+}

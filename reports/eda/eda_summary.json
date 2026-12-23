@@ -1,0 +1,254 @@
+{
+  "rows": 220320,
+  "sensors_total": 52,
+  "timestamp_monotonic": true,
+  "timestamp_duplicates": 0,
+  "non_1min_gaps": 0,
+  "orphan_recovering_count": 0,
+  "provisional_drop_sensors": [
+    "sensor_15",
+    "sensor_50",
+    "sensor_51"
+  ],
+  "provisional_active_count": 49,
+  "events": [
+    {
+      "event_id": 1,
+      "broken_row": 17155,
+      "broken_timestamp": "2018-04-12 21:55:00",
+      "recovery_end_row": 18099,
+      "recovery_end_timestamp": "2018-04-13 13:39:00",
+      "recovery_minutes": 944,
+      "recovery_hours": 15.73,
+      "normal_run_before_hours": 285.92,
+      "normal_run_before_days": 11.91
+    },
+    {
+      "event_id": 2,
+      "broken_row": 24510,
+      "broken_timestamp": "2018-04-18 00:30:00",
+      "recovery_end_row": 27620,
+      "recovery_end_timestamp": "2018-04-20 04:20:00",
+      "recovery_minutes": 3110,
+      "recovery_hours": 51.83,
+      "normal_run_before_hours": 106.85,
+      "normal_run_before_days": 4.45
+    },
+    {
+      "event_id": 3,
+      "broken_row": 69318,
+      "broken_timestamp": "2018-05-19 03:18:00",
+      "recovery_end_row": 70630,
+      "recovery_end_timestamp": "2018-05-20 01:10:00",
+      "recovery_minutes": 1312,
+      "recovery_hours": 21.87,
+      "normal_run_before_hours": 694.97,
+      "normal_run_before_days": 28.96
+    },
+    {
+      "event_id": 4,
+      "broken_row": 77790,
+      "broken_timestamp": "2018-05-25 00:30:00",
+      "recovery_end_row": 78395,
+      "recovery_end_timestamp": "2018-05-25 10:35:00",
+      "recovery_minutes": 605,
+      "recovery_hours": 10.08,
+      "normal_run_before_hours": 119.33,
+      "normal_run_before_days": 4.97
+    },
+    {
+      "event_id": 5,
+      "broken_row": 128040,
+      "broken_timestamp": "2018-06-28 22:00:00",
+      "recovery_end_row": 136430,
+      "recovery_end_timestamp": "2018-07-04 17:50:00",
+      "recovery_minutes": 8390,
+      "recovery_hours": 139.83,
+      "normal_run_before_hours": 827.42,
+      "normal_run_before_days": 34.48
+    },
+    {
+      "event_id": 6,
+      "broken_row": 141131,
+      "broken_timestamp": "2018-07-08 00:11:00",
+      "recovery_end_row": 141172,
+      "recovery_end_timestamp": "2018-07-08 00:52:00",
+      "recovery_minutes": 41,
+      "recovery_hours": 0.68,
+      "normal_run_before_hours": 78.35,
+      "normal_run_before_days": 3.26
+    },
+    {
+      "event_id": 7,
+      "broken_row": 166440,
+      "broken_timestamp": "2018-07-25 14:00:00",
+      "recovery_end_row": 166515,
+      "recovery_end_timestamp": "2018-07-25 15:15:00",
+      "recovery_minutes": 75,
+      "recovery_hours": 1.25,
+      "normal_run_before_hours": 421.13,
+      "normal_run_before_days": 17.55
+    }
+  ],
+  "clusters": {
+    "cluster_13": [
+      "sensor_00"
+    ],
+    "cluster_3": [
+      "sensor_01",
+      "sensor_02",
+      "sensor_03"
+    ],
+    "cluster_17": [
+      "sensor_04"
+    ],
+    "cluster_18": [
+      "sensor_05"
+    ],
+    "cluster_15": [
+      "sensor_06"
+    ],
+    "cluster_9": [
+      "sensor_07"
+    ],
+    "cluster_10": [
+      "sensor_08"
+    ],
+    "cluster_16": [
+      "sensor_09"
+    ],
+    "cluster_11": [
+      "sensor_10"
+    ],
+    "cluster_8": [
+      "sensor_11",
+      "sensor_12"
+    ],
+    "cluster_14": [
+      "sensor_13"
+    ],
+    "cluster_7": [
+      "sensor_14",
+      "sensor_16",
+      "sensor_17",
+      "sensor_18",
+      "sensor_19",
+      "sensor_20",
+      "sensor_21",
+      "sensor_22",
+      "sensor_23",
+      "sensor_24",
+      "sensor_25",
+      "sensor_26",
+      "sensor_34",
+      "sensor_35",
+      "sensor_36"
+    ],
+    "cluster_6": [
+      "sensor_27",
+      "sensor_28",
+      "sensor_29",
+      "sensor_30",
+      "sensor_31",
+      "sensor_32",
+      "sensor_33"
+    ],
+    "cluster_12": [
+      "sensor_37"
+    ],
+    "cluster_4": [
+      "sensor_38",
+      "sensor_39",
+      "sensor_41",
+      "sensor_42",
+      "sensor_47"
+    ],
+    "cluster_2": [
+      "sensor_40",
+      "sensor_43"
+    ],
+    "cluster_5": [
+      "sensor_44",
+      "sensor_45",
+      "sensor_46"
+    ],
+    "cluster_1": [
+      "sensor_48",
+      "sensor_49"
+    ]
+  },
+  "split_proposals": [
+    {
+      "name": "Option A (Train: B1-B4 | Val: B5 | Test: B6-B7)",
+      "train_val_cut": "2018-05-26 10:35:00",
+      "val_test_cut": "2018-07-05 17:50:00",
+      "val_first_breakdown_margin_hours": 803.4,
+      "test_first_breakdown_margin_hours": 54.4,
+      "splits": {
+        "train": {
+          "start": "2018-04-01 00:00:00",
+          "end": "2018-05-26 10:34:00",
+          "rows": 79835,
+          "days": 55.44,
+          "normal_days": 51.29,
+          "recovering_hours": 99.52,
+          "breakdowns": 4
+        },
+        "val": {
+          "start": "2018-05-26 10:35:00",
+          "end": "2018-07-05 17:49:00",
+          "rows": 58035,
+          "days": 40.3,
+          "normal_days": 34.48,
+          "recovering_hours": 139.83,
+          "breakdowns": 1
+        },
+        "test": {
+          "start": "2018-07-05 17:50:00",
+          "end": "2018-08-31 23:59:00",
+          "rows": 82450,
+          "days": 57.26,
+          "normal_days": 57.17,
+          "recovering_hours": 1.93,
+          "breakdowns": 2
+        }
+      }
+    },
+    {
+      "name": "Option B (Train: B1-B3 | Val: B4-B5 | Test: B6-B7)",
+      "train_val_cut": "2018-05-21 01:10:00",
+      "val_test_cut": "2018-07-05 17:50:00",
+      "val_first_breakdown_margin_hours": 95.3,
+      "test_first_breakdown_margin_hours": 54.4,
+      "splits": {
+        "train": {
+          "start": "2018-04-01 00:00:00",
+          "end": "2018-05-21 01:09:00",
+          "rows": 72070,
+          "days": 50.05,
+          "normal_days": 46.32,
+          "recovering_hours": 89.43,
+          "breakdowns": 3
+        },
+        "val": {
+          "start": "2018-05-21 01:10:00",
+          "end": "2018-07-05 17:49:00",
+          "rows": 65800,
+          "days": 45.69,
+          "normal_days": 39.45,
+          "recovering_hours": 149.92,
+          "breakdowns": 2
+        },
+        "test": {
+          "start": "2018-07-05 17:50:00",
+          "end": "2018-08-31 23:59:00",
+          "rows": 82450,
+          "days": 57.26,
+          "normal_days": 57.17,
+          "recovering_hours": 1.93,
+          "breakdowns": 2
+        }
+      }
+    }
+  ]
+}

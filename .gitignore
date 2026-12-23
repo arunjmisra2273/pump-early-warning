@@ -14,3 +14,7 @@ artifacts/
 # OS / Editor noise
 .DS_Store
 .vscode/
+
+# Intermediate cached matrices & large CSV exports
+data/cache/
+data/processed/*.csv
