@@ -1,0 +1,5 @@
+key,model,caught,fa_per_wk,fa_eps,b4_lead_h,b5_lead_h,ema_m,pers_m,z_alert,cpu_s,size_kb
+dl2_cnn1d_ae,DL-2: 1D-CNN AE (Raw 60m),2/2,0.855,4,58.55,56.15,10,30,14.73,6.59,319.4
+dl1_mlp_dae,DL-1: MLP Denoising AE,1/2,0.0,0,,44.67,5,30,11.89,0.41,1482.1
+ml2_iforest,ML-2: Isolation Forest,1/2,0.0,0,,59.65,5,30,2.63,79.61,2676.1
+ml1_pca,ML-1: PCA (SPE + T^2),1/2,0.214,1,,44.7,5,30,5.62,0.51,1449.7

@@ -1,0 +1,265 @@
+{
+  "ml1_pca": {
+    "display_name": "ML-1: PCA (SPE + T^2)",
+    "train_seconds": 12.14,
+    "val_cpu_infer_seconds": 0.51,
+    "artifact_size_kb": 1449.7,
+    "calibrator": {
+      "alert_threshold": 65.0,
+      "ema_span_min": 5,
+      "persistence_min": 30,
+      "p50": 0.15479907028503342,
+      "scale": 0.8132983250981625,
+      "z_alert": 5.6229,
+      "k": 0.07661223142728027
+    },
+    "val_metrics": {
+      "breakdowns_total": 2,
+      "breakdowns_caught": 1,
+      "catch_rate": 0.5,
+      "false_alarm_episodes": 1,
+      "false_alarm_minutes": 158,
+      "eligible_normal_weeks": 4.679,
+      "false_alarms_per_week": 0.214,
+      "median_lead_time_hours": 44.7,
+      "min_lead_time_hours": 44.7,
+      "max_lead_time_hours": 44.7,
+      "normal_health_median": 99.77,
+      "normal_health_p05": 91.74,
+      "breakdown_details": [
+        {
+          "local_event_id": 1,
+          "broken_pos": 5790,
+          "broken_timestamp": "2018-05-25 00:30:00",
+          "caught": false,
+          "first_alert_pos": null,
+          "first_alert_timestamp": null,
+          "lead_time_hours": null,
+          "started_before_72h_horizon": false,
+          "min_health_in_horizon": 27.41
+        },
+        {
+          "local_event_id": 2,
+          "broken_pos": 56040,
+          "broken_timestamp": "2018-06-28 22:00:00",
+          "caught": true,
+          "first_alert_pos": 53358,
+          "first_alert_timestamp": "2018-06-27 01:18:00",
+          "lead_time_hours": 44.7,
+          "started_before_72h_horizon": false,
+          "min_health_in_horizon": 39.66
+        }
+      ],
+      "false_alarm_episode_windows": [
+        {
+          "start_pos": 64431,
+          "end_pos": 64664,
+          "start_ts": "2018-07-04 17:51:00",
+          "end_ts": "2018-07-04 21:44:00",
+          "duration_min": 234
+        }
+      ]
+    },
+    "n_components": 86
+  },
+  "ml2_iforest": {
+    "display_name": "ML-2: Isolation Forest",
+    "train_seconds": 32.81,
+    "val_cpu_infer_seconds": 79.61,
+    "artifact_size_kb": 2676.1,
+    "calibrator": {
+      "alert_threshold": 65.0,
+      "ema_span_min": 5,
+      "persistence_min": 30,
+      "p50": 0.35835375105850226,
+      "scale": 0.0889358065641675,
+      "z_alert": 2.6347,
+      "k": 0.16350359285400776
+    },
+    "val_metrics": {
+      "breakdowns_total": 2,
+      "breakdowns_caught": 1,
+      "catch_rate": 0.5,
+      "false_alarm_episodes": 0,
+      "false_alarm_minutes": 0,
+      "eligible_normal_weeks": 4.679,
+      "false_alarms_per_week": 0.0,
+      "median_lead_time_hours": 59.65,
+      "min_lead_time_hours": 59.65,
+      "max_lead_time_hours": 59.65,
+      "normal_health_median": 98.41,
+      "normal_health_p05": 91.32,
+      "breakdown_details": [
+        {
+          "local_event_id": 1,
+          "broken_pos": 5790,
+          "broken_timestamp": "2018-05-25 00:30:00",
+          "caught": false,
+          "first_alert_pos": null,
+          "first_alert_timestamp": null,
+          "lead_time_hours": null,
+          "started_before_72h_horizon": false,
+          "min_health_in_horizon": 71.01
+        },
+        {
+          "local_event_id": 2,
+          "broken_pos": 56040,
+          "broken_timestamp": "2018-06-28 22:00:00",
+          "caught": true,
+          "first_alert_pos": 52461,
+          "first_alert_timestamp": "2018-06-26 10:21:00",
+          "lead_time_hours": 59.65,
+          "started_before_72h_horizon": false,
+          "min_health_in_horizon": 54.64
+        }
+      ],
+      "false_alarm_episode_windows": []
+    },
+    "shap_5row_seconds": 7.651
+  },
+  "dl1_mlp_dae": {
+    "display_name": "DL-1: MLP Denoising AE",
+    "train_seconds": 54.03,
+    "val_cpu_infer_seconds": 0.41,
+    "artifact_size_kb": 1482.1,
+    "calibrator": {
+      "alert_threshold": 65.0,
+      "ema_span_min": 5,
+      "persistence_min": 30,
+      "p50": 0.9362277966462227,
+      "scale": 6.991836054985896,
+      "z_alert": 11.8876,
+      "k": 0.03623800566072666
+    },
+    "val_metrics": {
+      "breakdowns_total": 2,
+      "breakdowns_caught": 1,
+      "catch_rate": 0.5,
+      "false_alarm_episodes": 0,
+      "false_alarm_minutes": 0,
+      "eligible_normal_weeks": 4.679,
+      "false_alarms_per_week": 0.0,
+      "median_lead_time_hours": 44.67,
+      "min_lead_time_hours": 44.67,
+      "max_lead_time_hours": 44.67,
+      "normal_health_median": 99.28,
+      "normal_health_p05": 91.15,
+      "breakdown_details": [
+        {
+          "local_event_id": 1,
+          "broken_pos": 5790,
+          "broken_timestamp": "2018-05-25 00:30:00",
+          "caught": false,
+          "first_alert_pos": null,
+          "first_alert_timestamp": null,
+          "lead_time_hours": null,
+          "started_before_72h_horizon": false,
+          "min_health_in_horizon": 52.91
+        },
+        {
+          "local_event_id": 2,
+          "broken_pos": 56040,
+          "broken_timestamp": "2018-06-28 22:00:00",
+          "caught": true,
+          "first_alert_pos": 53360,
+          "first_alert_timestamp": "2018-06-27 01:20:00",
+          "lead_time_hours": 44.67,
+          "started_before_72h_horizon": false,
+          "min_health_in_horizon": 42.94
+        }
+      ],
+      "false_alarm_episode_windows": []
+    },
+    "best_epoch": 26,
+    "best_es_mse": 5.453721,
+    "params": 377708,
+    "onnx_max_diff": 1.430511474609375e-05
+  },
+  "dl2_cnn1d_ae": {
+    "display_name": "DL-2: 1D-CNN AE (Raw 60m)",
+    "train_seconds": 76.13,
+    "val_cpu_infer_seconds": 6.59,
+    "artifact_size_kb": 319.4,
+    "calibrator": {
+      "alert_threshold": 65.0,
+      "ema_span_min": 10,
+      "persistence_min": 30,
+      "p50": 0.05151562042860383,
+      "scale": 0.10004003076913304,
+      "z_alert": 14.726,
+      "k": 0.02925321988947808
+    },
+    "val_metrics": {
+      "breakdowns_total": 2,
+      "breakdowns_caught": 2,
+      "catch_rate": 1.0,
+      "false_alarm_episodes": 4,
+      "false_alarm_minutes": 742,
+      "eligible_normal_weeks": 4.679,
+      "false_alarms_per_week": 0.855,
+      "median_lead_time_hours": 57.35,
+      "min_lead_time_hours": 56.15,
+      "max_lead_time_hours": 58.55,
+      "normal_health_median": 92.94,
+      "normal_health_p05": 87.48,
+      "breakdown_details": [
+        {
+          "local_event_id": 1,
+          "broken_pos": 5790,
+          "broken_timestamp": "2018-05-25 00:30:00",
+          "caught": true,
+          "first_alert_pos": 2277,
+          "first_alert_timestamp": "2018-05-22 13:57:00",
+          "lead_time_hours": 58.55,
+          "started_before_72h_horizon": false,
+          "min_health_in_horizon": 4.44
+        },
+        {
+          "local_event_id": 2,
+          "broken_pos": 56040,
+          "broken_timestamp": "2018-06-28 22:00:00",
+          "caught": true,
+          "first_alert_pos": 52671,
+          "first_alert_timestamp": "2018-06-26 13:51:00",
+          "lead_time_hours": 56.15,
+          "started_before_72h_horizon": false,
+          "min_health_in_horizon": 1.02
+        }
+      ],
+      "false_alarm_episode_windows": [
+        {
+          "start_pos": 6396,
+          "end_pos": 6682,
+          "start_ts": "2018-05-25 10:36:00",
+          "end_ts": "2018-05-25 15:22:00",
+          "duration_min": 287
+        },
+        {
+          "start_pos": 18414,
+          "end_pos": 18464,
+          "start_ts": "2018-06-02 18:54:00",
+          "end_ts": "2018-06-02 19:44:00",
+          "duration_min": 51
+        },
+        {
+          "start_pos": 29401,
+          "end_pos": 29435,
+          "start_ts": "2018-06-10 10:01:00",
+          "end_ts": "2018-06-10 10:35:00",
+          "duration_min": 35
+        },
+        {
+          "start_pos": 64431,
+          "end_pos": 64799,
+          "start_ts": "2018-07-04 17:51:00",
+          "end_ts": "2018-07-04 23:59:00",
+          "duration_min": 369
+        }
+      ]
+    },
+    "best_epoch": 25,
+    "best_es_mse": 0.813243,
+    "params": 78289,
+    "onnx_max_diff": 3.4570693969726562e-06
+  }
+}
